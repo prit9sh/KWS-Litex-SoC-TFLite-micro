@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/prit9sh/verilog-projects/litex-projects/LiteX_SRIP_tflite2/math-pipeline/requantize_pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module requant_pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/prit9sh/verilog-projects/litex-projects/LiteX_SRIP_tflite2/math-pipeline/tb_requantize.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module requant_pipeline_tb

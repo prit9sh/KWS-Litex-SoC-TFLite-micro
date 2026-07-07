@@ -1,0 +1,324 @@
+{
+    "csr_bases": {
+        "ctrl": 2181038080,
+        "identifier_mem": 2181040128,
+        "sdram": 2181042176,
+        "sim_finish": 2181044224,
+        "sim_marker": 2181046272,
+        "sim_trace": 2181048320,
+        "square": 2181050368,
+        "systolic": 2181052416,
+        "timer0": 2181054464,
+        "uart": 2181056512
+    },
+    "csr_registers": {
+        "ctrl_reset": {
+            "addr": 2181038080,
+            "size": 1,
+            "type": "rw"
+        },
+        "ctrl_scratch": {
+            "addr": 2181038084,
+            "size": 1,
+            "type": "rw"
+        },
+        "ctrl_bus_errors": {
+            "addr": 2181038088,
+            "size": 1,
+            "type": "ro"
+        },
+        "sdram_dfii_control": {
+            "addr": 2181042176,
+            "size": 1,
+            "type": "rw"
+        },
+        "sdram_dfii_pi0_command": {
+            "addr": 2181042180,
+            "size": 1,
+            "type": "rw"
+        },
+        "sdram_dfii_pi0_command_issue": {
+            "addr": 2181042184,
+            "size": 1,
+            "type": "rw"
+        },
+        "sdram_dfii_pi0_address": {
+            "addr": 2181042188,
+            "size": 1,
+            "type": "rw"
+        },
+        "sdram_dfii_pi0_baddress": {
+            "addr": 2181042192,
+            "size": 1,
+            "type": "rw"
+        },
+        "sdram_dfii_pi0_wrdata": {
+            "addr": 2181042196,
+            "size": 1,
+            "type": "rw"
+        },
+        "sdram_dfii_pi0_rddata": {
+            "addr": 2181042200,
+            "size": 1,
+            "type": "ro"
+        },
+        "sim_finish_finish": {
+            "addr": 2181044224,
+            "size": 1,
+            "type": "rw"
+        },
+        "sim_marker_marker": {
+            "addr": 2181046272,
+            "size": 1,
+            "type": "rw"
+        },
+        "sim_trace_enable": {
+            "addr": 2181048320,
+            "size": 1,
+            "type": "rw"
+        },
+        "square_value_in": {
+            "addr": 2181050368,
+            "size": 1,
+            "type": "rw"
+        },
+        "square_value_out": {
+            "addr": 2181050372,
+            "size": 1,
+            "type": "ro"
+        },
+        "systolic_ctrl": {
+            "addr": 2181052416,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_status": {
+            "addr": 2181052420,
+            "size": 1,
+            "type": "ro"
+        },
+        "systolic_src_a_addr": {
+            "addr": 2181052424,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_src_b_addr": {
+            "addr": 2181052428,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_dst_addr": {
+            "addr": 2181052432,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_stride_a": {
+            "addr": 2181052436,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_stride_b": {
+            "addr": 2181052440,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_stride_c": {
+            "addr": 2181052444,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_effective_m": {
+            "addr": 2181052448,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_effective_k": {
+            "addr": 2181052452,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_effective_l": {
+            "addr": 2181052456,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_size_m": {
+            "addr": 2181052460,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_size_k": {
+            "addr": 2181052464,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_size_l": {
+            "addr": 2181052468,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_req_bias": {
+            "addr": 2181052472,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_req_mult": {
+            "addr": 2181052476,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_req_shift": {
+            "addr": 2181052480,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_req_zp": {
+            "addr": 2181052484,
+            "size": 1,
+            "type": "rw"
+        },
+        "systolic_req_relu": {
+            "addr": 2181052488,
+            "size": 1,
+            "type": "rw"
+        },
+        "timer0_load": {
+            "addr": 2181054464,
+            "size": 1,
+            "type": "rw"
+        },
+        "timer0_reload": {
+            "addr": 2181054468,
+            "size": 1,
+            "type": "rw"
+        },
+        "timer0_en": {
+            "addr": 2181054472,
+            "size": 1,
+            "type": "rw"
+        },
+        "timer0_update_value": {
+            "addr": 2181054476,
+            "size": 1,
+            "type": "rw"
+        },
+        "timer0_value": {
+            "addr": 2181054480,
+            "size": 1,
+            "type": "ro"
+        },
+        "timer0_ev_status": {
+            "addr": 2181054484,
+            "size": 1,
+            "type": "ro"
+        },
+        "timer0_ev_pending": {
+            "addr": 2181054488,
+            "size": 1,
+            "type": "rw"
+        },
+        "timer0_ev_enable": {
+            "addr": 2181054492,
+            "size": 1,
+            "type": "rw"
+        },
+        "uart_rxtx": {
+            "addr": 2181056512,
+            "size": 1,
+            "type": "rw"
+        },
+        "uart_txfull": {
+            "addr": 2181056516,
+            "size": 1,
+            "type": "ro"
+        },
+        "uart_rxempty": {
+            "addr": 2181056520,
+            "size": 1,
+            "type": "ro"
+        },
+        "uart_ev_status": {
+            "addr": 2181056524,
+            "size": 1,
+            "type": "ro"
+        },
+        "uart_ev_pending": {
+            "addr": 2181056528,
+            "size": 1,
+            "type": "rw"
+        },
+        "uart_ev_enable": {
+            "addr": 2181056532,
+            "size": 1,
+            "type": "rw"
+        },
+        "uart_txempty": {
+            "addr": 2181056536,
+            "size": 1,
+            "type": "ro"
+        },
+        "uart_rxfull": {
+            "addr": 2181056540,
+            "size": 1,
+            "type": "ro"
+        }
+    },
+    "constants": {
+        "config_platform_name": "sim",
+        "config_clock_frequency": 100000000,
+        "config_cpu_has_interrupt": null,
+        "config_cpu_reset_addr": 0,
+        "config_cpu_type_picorv32": null,
+        "config_cpu_variant_standard": null,
+        "config_cpu_family": "riscv",
+        "config_cpu_name": "picorv32",
+        "config_cpu_human_name": "PicoRV32",
+        "config_cpu_nop": "nop",
+        "config_identifier": "NewCore Sim SoC 2026-06-08 17:07:48",
+        "bios_no_irq": null,
+        "uart_polling": null,
+        "config_csr_data_width": 32,
+        "config_csr_alignment": 32,
+        "config_csr_ordering_big": null,
+        "config_bus_standard": "wishbone",
+        "config_bus_data_width": 32,
+        "config_bus_address_width": 32,
+        "config_bus_bursting": 0,
+        "config_cpu_interrupts": 5,
+        "timer0_interrupt": 4,
+        "uart_interrupt": 3
+    },
+    "memories": {
+        "rom": {
+            "base": 0,
+            "size": 31457280,
+            "type": "cached"
+        },
+        "sram": {
+            "base": 1073741824,
+            "size": 131072,
+            "type": "cached"
+        },
+        "main_ram": {
+            "base": 33554432,
+            "size": 33554432,
+            "type": "cached"
+        },
+        "csr": {
+            "base": 2181038080,
+            "size": 65536,
+            "type": "io"
+        }
+    },
+    "cores": {
+        "ctrl": "SoCController",
+        "sdram": "LiteDRAMCore",
+        "sim_finish": "SimFinish",
+        "sim_marker": "SimMarker",
+        "sim_trace": "SimTrace",
+        "square": "SquareCore",
+        "systolic": "SystolicCore",
+        "timer0": "Timer",
+        "uart": "UART"
+    }
+}

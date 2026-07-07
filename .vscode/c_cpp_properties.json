@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "LiteX",
+            "includePath": [
+                "${workspaceFolder}/build/sim/software/include",
+                "${workspaceFolder}/build/sim/software/include/generated",
+                "${workspaceFolder}/build/sim/software/libbase",
+                "${workspaceFolder}/build/sim/software/libc",
+                "/Users/atharvsalokhe/litex-workspace/litex/litex/soc/software/libbase",
+                "/Users/atharvsalokhe/litex-workspace/litex/litex/soc/software/include"
+            ],
+            "defines": [],
+            "compilerPath": "/opt/homebrew/bin/riscv64-elf-gcc",
+            "cStandard": "c11",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}

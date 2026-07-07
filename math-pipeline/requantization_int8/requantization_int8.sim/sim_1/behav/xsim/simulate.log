@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+Stage 1 | acc_bias=0002028d, shift_in=00000000
+Stage 2 | product=0000000000000000
+Stage 3 | high_mul=00000000
+--- Final RTL Result:  127 ---
+INFO: xsimkernel Simulation Memory Usage: 294148 KB (Peak: 347320 KB), Simulation CPU Usage: 970 ms
